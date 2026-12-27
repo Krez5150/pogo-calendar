@@ -14,6 +14,7 @@ FEEDS = [
     "community_day",
     "raid_day",
     "raid_hour",
+    "raid_battles",
     "pokemon_spotlight_hour",
     "max_battles",
     "max_mondays",
@@ -22,7 +23,9 @@ FEEDS = [
 # For these feeds, keep only events with this word in the title.
 ONLY = {"pokemon_go_tour": "Global"}
 # These feeds' event pages only repeat the title and time, so skip them.
-NO_SUMMARY = {"raid_hour", "pokemon_spotlight_hour"}
+NO_SUMMARY = {"raid_hour", "raid_battles", "pokemon_spotlight_hour"}
+# These run for a week or more as a reference, so they don't need an alert.
+NO_ALERT = {"raid_battles"}
 
 BASE = "https://github.com/othyn/go-calendar/releases/latest/download/gocal__{}.ics"
 DETAILS = "https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/events.json"
@@ -149,6 +152,10 @@ def highlights(event, details):
             lines.append("\nBonuses:")
             lines += [f"• {times(b['text'])}" for b in community["bonuses"]]
             lines += [times(note) for note in community["bonusDisclaimers"]]
+    if raids := extra.get("raidbattles"):
+        lines.append(f"Raid bosses: {names(raids['bosses'])}")
+        if shinies := [p for p in raids["bosses"] if p["canBeShiny"]]:
+            lines.append(f"Can be shiny: {names(shinies)}")
     if event.get("eventType") == "raid-hour" and event.get("start"):
         if shinies := raid_shinies(event, details):
             lines.append(f"Can be shiny: {names(shinies)}")
@@ -170,7 +177,11 @@ def make_title(title, event, summary):
     title = re.sub(r"^\[[^\]]+\]\s*", "", title)
     title = re.sub(r"^\[Makeup\]\s*(.*)", r"\1 (Makeup)", title)
     title = re.sub(r"^(.*) during Max Monday$", r"\1 Max Monday", title)
-    title = title.replace(" Forme)", ")")
+    title = re.sub(r" Formes?\)", ")", title)
+    # "Mega Glalie in Mega Raids" -> "Mega Raids: Glalie"
+    if raid := re.match(r"(.+) in (\S+) Raid(?:s| Battles)$", title):
+        bosses, tier = raid[1].replace(f"{raid[2]} ", ""), raid[2].replace("-star", "★")
+        title = f"{tier} Raids: {bosses}"
     # "A (Therian), B (Therian), and C (Therian)" -> "A, B, and C (Therian)"
     forms = re.findall(r" \([^)]+\)", title)
     if len(forms) > 1 and len(set(forms)) == 1:
@@ -213,7 +224,7 @@ def rewrite(block, feed, details):
             line = f"SUMMARY:{escape(title)}"
         elif line.startswith("DESCRIPTION"):
             line = f"DESCRIPTION:{escape(text)}"
-        elif line == "END:VEVENT":
+        elif line == "END:VEVENT" and feed not in NO_ALERT:
             alert = make_alert(value(block, "DTSTART"), value(block, "DTEND"))
             lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{escape(title)}",
                       f"TRIGGER:{alert}", "END:VALARM"]
