@@ -8,9 +8,10 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Chingling Hatch Day
-DESCRIPTION:Starts at 11:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /chingling-hatch-day-2026/
+SUMMARY:Chingling Hatch Day
+DESCRIPTION:Chingling hatches much more frequently from 2 km Eggs with incr
+ eased Shiny chances!\n\nSat\, Dec 26\, 11:00 AM – 5:00 PM local time\n\n
+ https://leekduck.com/events/chingling-hatch-day-2026/
 URL:https://leekduck.com/events/chingling-hatch-day-2026/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg
@@ -18,16 +19,18 @@ DTSTART:20261226T110000
 DTEND:20261226T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Chingling Hatch Day
-TRIGGER:-PT15M
+DESCRIPTION:Chingling Hatch Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Winter Holiday 2026
-DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
- /winter-holiday-2026/
+SUMMARY:Winter Holiday 2026
+DESCRIPTION:Celebrate Winter Holiday with new costumed Pokémon\, Shiny Rol
+ ycoly\, Super Max Mega Glalie\, and an event GO Pass!\n\nTue\, Dec 22\, 10
+ :00 AM – Mon\, Dec 28\, 8:00 PM local time\n\nhttps://leekduck.com/event
+ s/winter-holiday-2026/
 URL:https://leekduck.com/events/winter-holiday-2026/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg
@@ -35,16 +38,18 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261229
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Winter Holiday 2026
-TRIGGER:-PT15M
+DESCRIPTION:Winter Holiday 2026
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] New Year's 2027
-DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
- /new-years-2027/
+SUMMARY:New Year's 2027
+DESCRIPTION:Celebrate the start of 2027 with branching Timed Research\, cos
+ tumed Pokémon in raids\, a higher Lucky trade limit\, and an increased ch
+ ance to encounter Shiny…\n\nTue\, Dec 29\, 10:00 AM – Mon\, Jan 4\, 8:
+ 00 PM local time\n\nhttps://leekduck.com/events/new-years-2027/
 URL:https://leekduck.com/events/new-years-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  026/2026-12-29-new-years-2027/new-years-2027.jpg
@@ -52,16 +57,18 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270105
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] New Year's 2027
-TRIGGER:-PT15M
+DESCRIPTION:New Year's 2027
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Winter Marathon: Warming Up
-DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
- /winter-marathon-warming-up-2027/
+SUMMARY:Winter Marathon: Warming Up
+DESCRIPTION:Winter Marathon: Warming Up features event-themed 5 km Eggs\, f
+ ree Timed Research\, and GO Pass bonuses.\n\nTue\, Jan 5\, 10:00 AM – Mo
+ n\, Jan 11\, 8:00 PM local time\n\nhttps://leekduck.com/events/winter-mara
+ thon-warming-up-2027/
 URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-
@@ -70,16 +77,18 @@ DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270112
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Winter Marathon: Warming Up
-TRIGGER:-PT15M
+DESCRIPTION:Winter Marathon: Warming Up
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Gone Fishing
-DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
- /gone-fishing-2027/
+SUMMARY:Gone Fishing
+DESCRIPTION:Wishiwashi makes its Pokémon GO debut during Gone Fishing\, wi
+ th Shiny Tatsugiri\, Rainy Lure Module encounters\, event-themed raids\, a
+ nd an event GO Pass!\n\nTue\, Jan 19\, 10:00 AM – Mon\, Jan 25\, 8:00 PM
+  local time\n\nhttps://leekduck.com/events/gone-fishing-2027/
 URL:https://leekduck.com/events/gone-fishing-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg
@@ -87,16 +96,19 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270126
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Gone Fishing
-TRIGGER:-PT15M
+DESCRIPTION:Gone Fishing
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Minior Showers: Eta Aquariids 2027
-DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
- /minior-showers-eta-aquariids-2027/
+SUMMARY:Minior Showers: Eta Aquariids 2027
+DESCRIPTION:Encounter Minior during the Eta Aquariids meteor shower\, with 
+ increased Stardust for catching Minior and boosted encounters from 5:00 p.
+ m. to 9:00 p.m. each…\n\nMon\, May 3\, 5:00 PM – Sat\, May 8\, 11:59 P
+ M local time\n\nhttps://leekduck.com/events/minior-showers-eta-aquariids-2
+ 027/
 URL:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/minior-showers-2
  026.jpg
@@ -104,16 +116,19 @@ DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270509
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Minior Showers: Eta Aquariids 2027
-TRIGGER:-PT15M
+DESCRIPTION:Minior Showers: Eta Aquariids 2027
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Minior Showers: Southern Delta Aquariids 2027
-DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
- /minior-showers-southern-delta-aquariids-2027/
+SUMMARY:Minior Showers: Southern Delta Aquariids 2027
+DESCRIPTION:Encounter Minior during the Southern Delta Aquariids meteor sho
+ wer\, with increased Stardust for catching Minior and boosted encounters f
+ rom 5:00 p.m. to…\n\nWed\, Jul 28\, 5:00 PM – Mon\, Aug 2\, 11:59 PM l
+ ocal time\n\nhttps://leekduck.com/events/minior-showers-southern-delta-aqu
+ ariids-2027/
 URL:https://leekduck.com/events/minior-showers-southern-delta-aquariids-202
  7/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/minior-showers-2
@@ -122,16 +137,18 @@ DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270803
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Minior Showers: Southern Delta Aquariids 2027
-TRIGGER:-PT15M
+DESCRIPTION:Minior Showers: Southern Delta Aquariids 2027
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[E] Minior Showers: Perseids 2027
-DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
- /minior-showers-perseids-2027/
+SUMMARY:Minior Showers: Perseids 2027
+DESCRIPTION:Encounter Minior during the Perseids meteor shower\, with incre
+ ased Stardust for catching Minior and boosted encounters from 5:00 p.m. to
+  9:00 p.m. each day.\n\nTue\, Aug 10\, 5:00 PM – Sun\, Aug 15\, 11:59 PM
+  local time\n\nhttps://leekduck.com/events/minior-showers-perseids-2027/
 URL:https://leekduck.com/events/minior-showers-perseids-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/minior-showers-2
  026.jpg
@@ -139,15 +156,21 @@ DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270816
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[E] Minior Showers: Perseids 2027
-TRIGGER:-PT15M
+DESCRIPTION:Minior Showers: Perseids 2027
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[CD] Treecko Community Day Classic
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
+SUMMARY:Treecko Community Day Classic
+DESCRIPTION:Treecko\, the Wood Gecko Pokémon\, will be featured during Jan
+ uary Community Day Classic.\n\nSat\, Jan 2\, 2:00 PM – 5:00 PM local tim
+ e\n\nFeatured: Treecko\nCan be shiny: Treecko\, Grovyle\, Sceptile\n\nBonu
+ ses:\n• Increased Spawns\n• 3× Catch XP\n• 3-hour Incense*\n• 1-h
+ our Lures**\n* Incense activated during the event lasts for three hours. T
+ his excludes Daily Adventure Incense.\n** The one-hour Lure Module bonus r
+ uns from 2:00 p.m. to 9:00 p.m. local time.\n\nhttps://leekduck.com/events
  /january-communitydayclassic2027/
 URL:https://leekduck.com/events/january-communitydayclassic2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
@@ -157,16 +180,25 @@ DTSTART:20270102T140000
 DTEND:20270102T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] Treecko Community Day Classic
-TRIGGER:-PT15M
+DESCRIPTION:Treecko Community Day Classic
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[CD] Charcadet Community Day
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /january-communityday2027/
+SUMMARY:Charcadet Community Day
+DESCRIPTION:Charcadet\, the Fire Child Pokémon\, will be featured during J
+ anuary Community Day.\n\nSat\, Jan 16\, 2:00 PM – 5:00 PM local time\n\n
+ Featured: Charcadet\nCan be shiny: Charcadet\, Armarouge\, Ceruledge\n\nBo
+ nuses:\n• Increased Spawns\n• 3× Catch Stardust\n• 2× Catch Candy\
+ n• 2× Chance for Trainers level 31 and up to receive Candy XL from catc
+ hing Pokémon\n• 3-hour Incense\n• 1-hour Lures*\n• One additional S
+ pecial Trade for a maximum of two for the day*\n• 50% less Stardust for 
+ trades*\n* The one-hour Lure Module bonus and both trade bonuses run until
+  9:00 p.m. local time.\nThe three-hour Incense bonus excludes Daily Advent
+ ure Incense. Take a few snapshots during Community Day for a surprise.\n\n
+ https://leekduck.com/events/january-communityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  027/2027-01-16-january-communityday2027/charcadet-community-day.jpg
@@ -174,32 +206,34 @@ DTSTART:20270116T140000
 DTEND:20270116T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] Charcadet Community Day
-TRIGGER:-PT15M
+DESCRIPTION:Charcadet Community Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[CD] February Community Day
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /february-communityday2027/
+SUMMARY:February Community Day
+DESCRIPTION:Details haven't been announced yet.\n\nSat\, Feb 6\, 2:00 PM 
+ – 5:00 PM local time\n\nhttps://leekduck.com/events/february-communityda
+ y2027/
 URL:https://leekduck.com/events/february-communityday2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
 DTSTART:20270206T140000
 DTEND:20270206T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] February Community Day
-TRIGGER:-PT15M
+DESCRIPTION:February Community Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:froslass-super-mega-raid-day-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[RD] Froslass Super Mega Raid Day
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /froslass-super-mega-raid-day-2027/
+SUMMARY:Froslass Super Mega Raid Day
+DESCRIPTION:Mega Froslass makes its Pokémon GO debut in Super Mega Raids o
+ n January 9!\n\nSat\, Jan 9\, 2:00 PM – 5:00 PM local time\n\nhttps://le
+ ekduck.com/events/froslass-super-mega-raid-day-2027/
 URL:https://leekduck.com/events/froslass-super-mega-raid-day-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/froslass-super-m
  ega-raid-day-2027.jpg
@@ -207,16 +241,17 @@ DTSTART:20270109T140000
 DTEND:20270109T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RD] Froslass Super Mega Raid Day
-TRIGGER:-PT15M
+DESCRIPTION:Froslass Super Mega Raid Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[RD] Super Mega Raid Day
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /super-mega-raid-day-january-30-2027/
+SUMMARY:Super Mega Raid Day
+DESCRIPTION:Details haven't been announced yet.\n\nSat\, Jan 30\, 2:00 PM 
+ – 5:00 PM local time\n\nhttps://leekduck.com/events/super-mega-raid-day-
+ january-30-2027/
 URL:https://leekduck.com/events/super-mega-raid-day-january-30-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
  mg.jpg
@@ -224,16 +259,17 @@ DTSTART:20270130T140000
 DTEND:20270130T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RD] Super Mega Raid Day
-TRIGGER:-PT15M
+DESCRIPTION:Super Mega Raid Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
 DTSTAMP:20261226T051636Z
-SUMMARY:[RD] Raid Day
-DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
- /raid-day-february-2027/
+SUMMARY:Raid Day
+DESCRIPTION:Details haven't been announced yet.\n\nSat\, Feb 13\, 2:00 PM 
+ – 5:00 PM local time\n\nhttps://leekduck.com/events/raid-day-february-20
+ 27/
 URL:https://leekduck.com/events/raid-day-february-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
  mg.jpg
@@ -241,98 +277,98 @@ DTSTART:20270213T140000
 DTEND:20270213T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RD] Raid Day
-TRIGGER:-PT15M
+DESCRIPTION:Raid Day
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
 DTSTAMP:20261226T051636Z
-SUMMARY:[RH] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
- dorus (Therian Forme) Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20261230/
+SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian) Raid Hour
+DESCRIPTION:Wed\, Dec 30\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
+ Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Therian)\n\nhttps://l
+ eekduck.com/events/raidhour20261230/
 URL:https://leekduck.com/events/raidhour20261230/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20261230T180000
 DTEND:20261230T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and
-  Landorus (Therian Forme) Raid Hour
+DESCRIPTION:Tornadus\, Thundurus\, and Landorus (Therian) Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106
 DTSTAMP:20261226T051636Z
-SUMMARY:[RH] Mega Latios Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20270106/
+SUMMARY:Mega Latios Raid Hour
+DESCRIPTION:Wed\, Jan 6\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: M
+ ega Latios\n\nhttps://leekduck.com/events/raidhour20270106/
 URL:https://leekduck.com/events/raidhour20270106/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270106T180000
 DTEND:20270106T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Mega Latios Raid Hour
+DESCRIPTION:Mega Latios Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113
 DTSTAMP:20261226T051636Z
-SUMMARY:[RH] Mega Latias Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20270113/
+SUMMARY:Mega Latias Raid Hour
+DESCRIPTION:Wed\, Jan 13\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
+ Mega Latias\n\nhttps://leekduck.com/events/raidhour20270113/
 URL:https://leekduck.com/events/raidhour20270113/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270113T180000
 DTEND:20270113T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Mega Latias Raid Hour
+DESCRIPTION:Mega Latias Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120
 DTSTAMP:20261226T051636Z
-SUMMARY:[RH] Raikou\, Entei\, and Suicune Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20270120/
+SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Wed\, Jan 20\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
+ Raikou\, Entei\, Suicune\n\nhttps://leekduck.com/events/raidhour20270120/
 URL:https://leekduck.com/events/raidhour20270120/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270120T180000
 DTEND:20270120T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Raikou\, Entei\, and Suicune Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127
 DTSTAMP:20261226T051636Z
-SUMMARY:[RH] Reshiram Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20270127/
+SUMMARY:Reshiram Raid Hour
+DESCRIPTION:Wed\, Jan 27\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
+ Reshiram\n\nhttps://leekduck.com/events/raidhour20270127/
 URL:https://leekduck.com/events/raidhour20270127/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270127T180000
 DTEND:20270127T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Reshiram Raid Hour
+DESCRIPTION:Reshiram Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
 DTSTAMP:20261226T051636Z
-SUMMARY:[PSH] Plusle and Minun Spotlight Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /pokemonspotlighthour2026-12-31/
+SUMMARY:Plusle and Minun Spotlight Hour (2× Catch Candy)
+DESCRIPTION:Thu\, Dec 31\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
+ ch Candy\nFeatured: Plusle\, Minun\nCan be shiny: Plusle\, Minun\n\nhttps:
+ //leekduck.com/events/pokemonspotlighthour2026-12-31/
 URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
  hour.jpg
@@ -340,16 +376,17 @@ DTSTART:20261231T180000
 DTEND:20261231T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[PSH] Plusle and Minun Spotlight Hour
+DESCRIPTION:Plusle and Minun Spotlight Hour (2× Catch Candy)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07
 DTSTAMP:20261226T051636Z
-SUMMARY:[PSH] Machop Spotlight Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /pokemonspotlighthour2027-01-07/
+SUMMARY:Machop Spotlight Hour (2× Transfer Candy)
+DESCRIPTION:Thu\, Jan 7\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Tran
+ sfer Candy\nFeatured: Machop\nCan be shiny: Machop\n\nhttps://leekduck.com
+ /events/pokemonspotlighthour2027-01-07/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
  hour.jpg
@@ -357,16 +394,17 @@ DTSTART:20270107T180000
 DTEND:20270107T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[PSH] Machop Spotlight Hour
+DESCRIPTION:Machop Spotlight Hour (2× Transfer Candy)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14
 DTSTAMP:20261226T051636Z
-SUMMARY:[PSH] Shroomish Spotlight Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /pokemonspotlighthour2027-01-14/
+SUMMARY:Shroomish Spotlight Hour (2× Catch Stardust)
+DESCRIPTION:Thu\, Jan 14\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
+ ch Stardust\nFeatured: Shroomish\nCan be shiny: Shroomish\n\nhttps://leekd
+ uck.com/events/pokemonspotlighthour2027-01-14/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
  hour.jpg
@@ -374,16 +412,18 @@ DTSTART:20270114T180000
 DTEND:20270114T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[PSH] Shroomish Spotlight Hour
+DESCRIPTION:Shroomish Spotlight Hour (2× Catch Stardust)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21
 DTSTAMP:20261226T051636Z
-SUMMARY:[PSH] Goldeen\, Remoraid\, and Finneon Spotlight Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /pokemonspotlighthour2027-01-21/
+SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour (2× Evolution XP)
+DESCRIPTION:Thu\, Jan 21\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Evo
+ lution XP\nFeatured: Goldeen\, Remoraid\, Finneon\nCan be shiny: Goldeen\,
+  Remoraid\, Finneon\n\nhttps://leekduck.com/events/pokemonspotlighthour202
+ 7-01-21/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
  hour.jpg
@@ -391,16 +431,18 @@ DTSTART:20270121T180000
 DTEND:20270121T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[PSH] Goldeen\, Remoraid\, and Finneon Spotlight Hour
+DESCRIPTION:Goldeen\, Remoraid\, and Finneon Spotlight Hour (2× Evolution 
+ XP)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28
 DTSTAMP:20261226T051636Z
-SUMMARY:[PSH] Stunky Spotlight Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /pokemonspotlighthour2027-01-28/
+SUMMARY:Stunky Spotlight Hour (2× Catch XP)
+DESCRIPTION:Thu\, Jan 28\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
+ ch XP\nFeatured: Stunky\nCan be shiny: Stunky\n\nhttps://leekduck.com/even
+ ts/pokemonspotlighthour2027-01-28/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
  hour.jpg
@@ -408,8 +450,157 @@ DTSTART:20270128T180000
 DTEND:20270128T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[PSH] Stunky Spotlight Hour
+DESCRIPTION:Stunky Spotlight Hour (2× Catch XP)
 TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gigantamax-inteleon-max-battle-day-makeup
+DTSTAMP:20261226T051636Z
+SUMMARY:Gigantamax Inteleon Max Battle Day (GMT+8 to GMT+14 only)
+DESCRIPTION:Gigantamax Inteleon returns on January 17 from 2:00 p.m. to 5:0
+ 0 p.m. local time in time zones from GMT+8 through GMT+14.\n\nSun\, Jan 17
+ \, 2:00 PM – 5:00 PM local time\n\nhttps://leekduck.com/events/gigantama
+ x-inteleon-max-battle-day-makeup/
+URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-intele
+ on-max-battle-day-makeup.jpg
+DTSTART:20270117T140000
+DTEND:20270117T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gigantamax Inteleon Max Battle Day (GMT+8 to GMT+14 only)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gigantamax-toxtricity-max-battle-day-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Gigantamax Toxtricity Max Battle Day
+DESCRIPTION:Gigantamax Toxtricity takes center stage in six-star Max Battle
+ s!\n\nSat\, Jan 23\, 2:00 PM – 5:00 PM local time\n\nhttps://leekduck.co
+ m/events/gigantamax-toxtricity-max-battle-day-2027/
+URL:https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtri
+ city-max-battle-day.jpg
+DTSTART:20270123T140000
+DTEND:20270123T170000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gigantamax Toxtricity Max Battle Day
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2026-12-28
+DTSTAMP:20261226T051636Z
+SUMMARY:Dynamax Magikarp Max Monday
+DESCRIPTION:Dynamax Magikarp may appear in Max Battles from December 28\, 2
+ 026 through January 3\, 2027.\n\nMon\, Dec 28\, 6:00 AM – 9:00 PM local 
+ time\n\nhttps://leekduck.com/events/max-mondays-2026-12-28/
+URL:https://leekduck.com/events/max-mondays-2026-12-28/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART:20261228T060000
+DTEND:20261228T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Magikarp Max Monday
+TRIGGER:PT180M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-04
+DTSTAMP:20261226T051636Z
+SUMMARY:Dynamax Roggenrola Max Monday
+DESCRIPTION:Dynamax Roggenrola may appear in Max Battles from January 4 thr
+ ough January 10\, 2027.\n\nMon\, Jan 4\, 6:00 AM – 9:00 PM local time\n\
+ nhttps://leekduck.com/events/max-mondays-2027-01-04/
+URL:https://leekduck.com/events/max-mondays-2027-01-04/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART:20270104T060000
+DTEND:20270104T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Roggenrola Max Monday
+TRIGGER:PT180M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-11
+DTSTAMP:20261226T051636Z
+SUMMARY:Dynamax Slowpoke Max Monday
+DESCRIPTION:Dynamax Slowpoke may appear in Max Battles from January 11 thro
+ ugh January 17\, 2027.\n\nMon\, Jan 11\, 6:00 AM – 9:00 PM local time\n\
+ nhttps://leekduck.com/events/max-mondays-2027-01-11/
+URL:https://leekduck.com/events/max-mondays-2027-01-11/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART:20270111T060000
+DTEND:20270111T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Slowpoke Max Monday
+TRIGGER:PT180M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-18
+DTSTAMP:20261226T051636Z
+SUMMARY:Dynamax Mareanie Max Monday
+DESCRIPTION:Dynamax Mareanie may appear in Max Battles from January 18 thro
+ ugh January 24\, 2027.\n\nMon\, Jan 18\, 6:00 AM – 9:00 PM local time\n\
+ nhttps://leekduck.com/events/max-mondays-2027-01-18/
+URL:https://leekduck.com/events/max-mondays-2027-01-18/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART:20270118T060000
+DTEND:20270118T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Mareanie Max Monday
+TRIGGER:PT180M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-25
+DTSTAMP:20261226T051636Z
+SUMMARY:Dynamax Trapinch Max Monday
+DESCRIPTION:Dynamax Trapinch may appear in Max Battles from January 25 thro
+ ugh January 31\, 2027.\n\nMon\, Jan 25\, 6:00 AM – 9:00 PM local time\n\
+ nhttps://leekduck.com/events/max-mondays-2027-01-25/
+URL:https://leekduck.com/events/max-mondays-2027-01-25/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART:20270125T060000
+DTEND:20270125T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Trapinch Max Monday
+TRIGGER:PT180M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-go-tour-alola-global-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Pokémon GO Tour: Alola - Global 2027
+DESCRIPTION:Celebrate Alola worldwide on February 27–28\, 2027\, with Typ
+ e: Null\, rotating habitats\, costumed Pikachu\, and optional ticketed res
+ earch.\n\nSat\, Feb 27\, 10:00 AM – Sun\, Feb 28\, 6:00 PM local time\n\
+ nhttps://leekduck.com/events/pokemon-go-tour-alola-global-2027/
+URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-glo
+ bal-2027.jpg
+DTSTART:20270227T100000
+DTEND:20270228T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pokémon GO Tour: Alola - Global 2027
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
