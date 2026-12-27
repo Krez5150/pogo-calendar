@@ -363,6 +363,162 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:lugia-in-5-star-raid-battles-december-2026
+DTSTAMP:20261226T051636Z
+SUMMARY:5★ Raids: Lugia
+DESCRIPTION:Wed\, Dec 23\, 6:00 AM – Tue\, Dec 29\, 10:00 PM local time\n
+ \nRaid bosses: Lugia\nCan be shiny: Lugia\n\nhttps://leekduck.com/events/l
+ ugia-in-5-star-raid-battles-december-2026/
+URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-glalie-in-mega-raids-december-2026
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Glalie
+DESCRIPTION:Wed\, Dec 23\, 6:00 AM – Tue\, Dec 29\, 10:00 PM local time\n
+ \nRaid bosses: Mega Glalie\nCan be shiny: Mega Glalie\n\nhttps://leekduck.
+ com/events/mega-glalie-in-mega-raids-december-2026/
+URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261230
+END:VEVENT
+BEGIN:VEVENT
+UID:shadow-dialga-in-shadow-raids-december-2026
+DTSTAMP:20261226T051636Z
+SUMMARY:Shadow Raids: Dialga
+DESCRIPTION:Wed\, Dec 2\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\n
+ Raid bosses: Dialga\n\nhttps://leekduck.com/events/shadow-dialga-in-shadow
+ -raids-december-2026/
+URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026
+ /
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270106
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-falinks-in-mega-raids-december-2026
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Falinks
+DESCRIPTION:Wed\, Dec 30\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\
+ nRaid bosses: Mega Falinks\nCan be shiny: Mega Falinks\n\nhttps://leekduck
+ .com/events/mega-falinks-in-mega-raids-december-2026/
+URL:https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+END:VEVENT
+BEGIN:VEVENT
+UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
+ ber-2026
+DTSTAMP:20261226T051636Z
+SUMMARY:5★ Raids: Tornadus\, Thundurus\, and Landorus (Therian)
+DESCRIPTION:Wed\, Dec 30\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\
+ nRaid bosses: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Therian
+ )\nCan be shiny: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Ther
+ ian)\n\nhttps://leekduck.com/events/tornadus-thundurus-landorus-therian-fo
+ rmes-in-5-star-raid-battles-december-2026/
+URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
+ in-5-star-raid-battles-december-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/tornadus-thundur
+ us-landorus-go-tour.jpg
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270106
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latios-in-mega-raids-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Latios
+DESCRIPTION:Wed\, Jan 6\, 6:00 AM – Tue\, Jan 12\, 10:00 PM local time\n\
+ nRaid bosses: Mega Latios\nCan be shiny: Mega Latios\n\nhttps://leekduck.c
+ om/events/mega-latios-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-mega
+ -latias.jpg
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270113
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latias-in-mega-raids-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Latias
+DESCRIPTION:Wed\, Jan 13\, 6:00 AM – Tue\, Jan 19\, 10:00 PM local time\n
+ \nRaid bosses: Mega Latias\nCan be shiny: Mega Latias\n\nhttps://leekduck.
+ com/events/mega-latias-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-mega
+ -latias.jpg
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270120
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-mawile-in-mega-raids-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Mawile
+DESCRIPTION:Wed\, Jan 20\, 6:00 AM – Tue\, Jan 26\, 10:00 PM local time\n
+ \nRaid bosses: Mega Mawile\nCan be shiny: Mega Mawile\n\nhttps://leekduck.
+ com/events/mega-mawile-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+END:VEVENT
+BEGIN:VEVENT
+UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:5★ Raids: Raikou\, Entei\, and Suicune
+DESCRIPTION:Wed\, Jan 20\, 6:00 AM – Tue\, Jan 26\, 10:00 PM local time\n
+ \nRaid bosses: Raikou\, Entei\, Suicune\nCan be shiny: Raikou\, Entei\, Su
+ icune\n\nhttps://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-b
+ attles-january-2027/
+URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
+ -january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts
+ .jpg
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270127
+END:VEVENT
+BEGIN:VEVENT
+UID:shadow-palkia-in-shadow-raids-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Shadow Raids: Palkia
+DESCRIPTION:Wed\, Jan 6\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\n
+ Raid bosses: Palkia\n\nhttps://leekduck.com/events/shadow-palkia-in-shadow
+ -raids-january-2027/
+URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270203
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-steelix-in-mega-raids-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:Mega Raids: Steelix
+DESCRIPTION:Wed\, Jan 27\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\
+ nRaid bosses: Mega Steelix\nCan be shiny: Mega Steelix\n\nhttps://leekduck
+ .com/events/mega-steelix-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+END:VEVENT
+BEGIN:VEVENT
+UID:reshiram-in-5-star-raid-battles-january-2027
+DTSTAMP:20261226T051636Z
+SUMMARY:5★ Raids: Reshiram
+DESCRIPTION:Wed\, Jan 27\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\
+ nRaid bosses: Reshiram\nCan be shiny: Reshiram\n\nhttps://leekduck.com/eve
+ nts/reshiram-in-5-star-raid-battles-january-2027/
+URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
+ 7/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
 DTSTAMP:20261226T051636Z
 SUMMARY:Plusle and Minun Spotlight Hour (2× Catch Candy)
