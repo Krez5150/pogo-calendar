@@ -3,7 +3,7 @@ import pathlib
 import re
 import urllib.request
 
-# Add or remove feeds here. go_battle_league (PvP) is left out on purpose.
+# Add or remove feeds here.
 FEEDS = [
     "event",
     "community_day",
