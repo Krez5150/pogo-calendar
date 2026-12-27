@@ -3,18 +3,19 @@ on:
   schedule:
     - cron: "17 8 * * *"
   workflow_dispatch:
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+    inputs:
+      publish:
+        description: Publish to GitHub Pages
+        type: boolean
+        default: true
+permissions: {}
 concurrency:
   group: update-calendar
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v6
       - run: python3 build.py
@@ -25,11 +26,21 @@ jobs:
           git add docs/pogo.ics
           git diff --cached --quiet || git commit -m "Update calendar"
           git push
-      # Pushes made with the workflow's own token don't trigger a Pages build,
-      # so publish from here instead.
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
+  # Pushes made with the workflow's own token don't trigger a Pages build,
+  # so publish from here instead.
+  publish:
+    needs: update
+    if: github.event_name == 'schedule' || inputs.publish
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
