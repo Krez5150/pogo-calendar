@@ -2,6 +2,8 @@ name: Update calendar
 on:
   schedule:
     - cron: "17 8 * * *"
+    # GO Calendar sometimes updates later in the day.
+    - cron: "17 21 * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -18,6 +20,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
+      # Stops here, leaving the live calendar alone, if anything looks wrong.
       - run: python3 build.py
       - name: Save the new calendar
         run: |
