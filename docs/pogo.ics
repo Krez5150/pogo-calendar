@@ -10,9 +10,8 @@ UID:winter-holiday-2026
 DTSTAMP:20261229T063532Z
 SUMMARY:Winter Holiday 2026
 DESCRIPTION:Celebrate Winter Holiday with new costumed Pokémon\, Shiny Rol
- ycoly\, Super Max Mega Glalie\, and an event GO Pass!\n\nTue\, Dec 22\, 10
- :00 AM – Mon\, Dec 28\, 8:00 PM local time\n\nhttps://leekduck.com/event
- s/winter-holiday-2026/
+ ycoly\, Super Max Mega Glalie\, and an event GO Pass!\n\nStarts at 10:00\,
+  ends at 20:00.\n\nhttps://leekduck.com/events/winter-holiday-2026/
 URL:https://leekduck.com/events/winter-holiday-2026/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
  026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg
@@ -267,9 +266,8 @@ BEGIN:VEVENT
 UID:raidhour20261230
 DTSTAMP:20261229T063532Z
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian) Raid Hour
-DESCRIPTION:Wed\, Dec 30\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
- Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Therian)\n\nhttps://l
- eekduck.com/events/raidhour20261230/
+DESCRIPTION:Wed\, Dec 30\, 6:00 PM – 7:00 PM local time\n\nhttps://leekdu
+ ck.com/events/raidhour20261230/
 URL:https://leekduck.com/events/raidhour20261230/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20261230T180000
@@ -316,8 +314,8 @@ BEGIN:VEVENT
 UID:raidhour20270120
 DTSTAMP:20261229T063532Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
-DESCRIPTION:Wed\, Jan 20\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
- Raikou\, Entei\, Suicune\n\nhttps://leekduck.com/events/raidhour20270120/
+DESCRIPTION:Wed\, Jan 20\, 6:00 PM – 7:00 PM local time\n\nhttps://leekdu
+ ck.com/events/raidhour20270120/
 URL:https://leekduck.com/events/raidhour20270120/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270120T180000
@@ -332,8 +330,8 @@ BEGIN:VEVENT
 UID:raidhour20270127
 DTSTAMP:20261229T063532Z
 SUMMARY:Reshiram Raid Hour
-DESCRIPTION:Wed\, Jan 27\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
- Reshiram\n\nhttps://leekduck.com/events/raidhour20270127/
+DESCRIPTION:Wed\, Jan 27\, 6:00 PM – 7:00 PM local time\n\nhttps://leekdu
+ ck.com/events/raidhour20270127/
 URL:https://leekduck.com/events/raidhour20270127/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
 DTSTART:20270127T180000
@@ -399,10 +397,8 @@ UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
 DTSTAMP:20261229T063532Z
 SUMMARY:5★ Raids: Tornadus\, Thundurus\, and Landorus (Therian)
 DESCRIPTION:Wed\, Dec 30\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\
- nRaid bosses: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Therian
- )\nCan be shiny: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Ther
- ian)\n\nhttps://leekduck.com/events/tornadus-thundurus-landorus-therian-fo
- rmes-in-5-star-raid-battles-december-2026/
+ nRaid bosses: \n\nhttps://leekduck.com/events/tornadus-thundurus-landorus-
+ therian-formes-in-5-star-raid-battles-december-2026/
 URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
  in-5-star-raid-battles-december-2026/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/tornadus-thundur
@@ -453,9 +449,8 @@ UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
 DTSTAMP:20261229T063532Z
 SUMMARY:5★ Raids: Raikou\, Entei\, and Suicune
 DESCRIPTION:Wed\, Jan 20\, 6:00 AM – Tue\, Jan 26\, 10:00 PM local time\n
- \nRaid bosses: Raikou\, Entei\, Suicune\nCan be shiny: Raikou\, Entei\, Su
- icune\n\nhttps://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-b
- attles-january-2027/
+ \nRaid bosses: \n\nhttps://leekduck.com/events/raikou-entei-suicune-in-5-s
+ tar-raid-battles-january-2027/
 URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
  -january-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts
@@ -492,8 +487,8 @@ UID:reshiram-in-5-star-raid-battles-january-2027
 DTSTAMP:20261229T063532Z
 SUMMARY:5★ Raids: Reshiram
 DESCRIPTION:Wed\, Jan 27\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\
- nRaid bosses: Reshiram\nCan be shiny: Reshiram\n\nhttps://leekduck.com/eve
- nts/reshiram-in-5-star-raid-battles-january-2027/
+ nRaid bosses: \n\nhttps://leekduck.com/events/reshiram-in-5-star-raid-batt
+ les-january-2027/
 URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
  7/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
@@ -636,8 +631,8 @@ UID:max-mondays-2026-12-28
 DTSTAMP:20261229T063532Z
 SUMMARY:Dynamax Magikarp Max Monday
 DESCRIPTION:Dynamax Magikarp may appear in Max Battles from December 28\, 2
- 026 through January 3\, 2027.\n\nMon\, Dec 28\, 6:00 AM – 9:00 PM local 
- time\n\nhttps://leekduck.com/events/max-mondays-2026-12-28/
+ 026 through January 3\, 2027.\n\nStarts at 06:00\, ends at 21:00.\n\nhttps
+ ://leekduck.com/events/max-mondays-2026-12-28/
 URL:https://leekduck.com/events/max-mondays-2026-12-28/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
  o.jpg
