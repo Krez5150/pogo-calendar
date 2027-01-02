@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:New Year's 2027
 DESCRIPTION:Celebrate the start of 2027 with branching Timed Research\, cos
  tumed Pokémon in raids\, a higher Lucky trade limit\, and an increased ch
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Winter Marathon: Warming Up
 DESCRIPTION:Winter Marathon: Warming Up features event-themed 5 km Eggs\, f
  ree Timed Research\, and GO Pass bonuses.\n\nTue\, Jan 5\, 10:00 AM – Mo
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Gone Fishing
 DESCRIPTION:Wishiwashi makes its Pokémon GO debut during Gone Fishing\, wi
  th Shiny Tatsugiri\, Rainy Lure Module encounters\, event-themed raids\, a
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
 DESCRIPTION:Encounter Minior during the Eta Aquariids meteor shower\, with 
  increased Stardust for catching Minior and boosted encounters from 5:00 p.
@@ -85,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
 DESCRIPTION:Encounter Minior during the Southern Delta Aquariids meteor sho
  wer\, with increased Stardust for catching Minior and boosted encounters f
@@ -106,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Minior Showers: Perseids 2027
 DESCRIPTION:Encounter Minior during the Perseids meteor shower\, with incre
  ased Stardust for catching Minior and boosted encounters from 5:00 p.m. to
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Treecko Community Day Classic
 DESCRIPTION:Treecko\, the Wood Gecko Pokémon\, will be featured during Jan
  uary Community Day Classic.\n\nSat\, Jan 2\, 2:00 PM – 5:00 PM local tim
@@ -149,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Charcadet Community Day
 DESCRIPTION:Charcadet\, the Fire Child Pokémon\, will be featured during J
  anuary Community Day.\n\nSat\, Jan 16\, 2:00 PM – 5:00 PM local time\n\n
@@ -175,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:February Community Day
 DESCRIPTION:Details haven't been announced yet.\n\nSat\, Feb 6\, 2:00 PM 
  – 5:00 PM local time\n\nhttps://leekduck.com/events/february-communityda
@@ -192,7 +192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:froslass-super-mega-raid-day-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Froslass Super Mega Raid Day
 DESCRIPTION:Mega Froslass makes its Pokémon GO debut in Super Mega Raids o
  n January 9!\n\nSat\, Jan 9\, 2:00 PM – 5:00 PM local time\n\nhttps://le
@@ -210,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Super Mega Raid Day
 DESCRIPTION:Details haven't been announced yet.\n\nSat\, Jan 30\, 2:00 PM 
  – 5:00 PM local time\n\nhttps://leekduck.com/events/super-mega-raid-day-
@@ -228,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Raid Day
 DESCRIPTION:Details haven't been announced yet.\n\nSat\, Feb 13\, 2:00 PM 
  – 5:00 PM local time\n\nhttps://leekduck.com/events/raid-day-february-20
@@ -246,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Latios Raid Hour
 DESCRIPTION:Wed\, Jan 6\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: M
  ega Latios\n\nhttps://leekduck.com/events/raidhour20270106/
@@ -262,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Latias Raid Hour
 DESCRIPTION:Wed\, Jan 13\, 6:00 PM – 7:00 PM local time\n\nCan be shiny: 
  Mega Latias\n\nhttps://leekduck.com/events/raidhour20270113/
@@ -278,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
 DESCRIPTION:Wed\, Jan 20\, 6:00 PM – 7:00 PM local time\n\nhttps://leekdu
  ck.com/events/raidhour20270120/
@@ -294,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Reshiram Raid Hour
 DESCRIPTION:Wed\, Jan 27\, 6:00 PM – 7:00 PM local time\n\nhttps://leekdu
  ck.com/events/raidhour20270127/
@@ -310,7 +310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Shadow Raids: Dialga
 DESCRIPTION:Wed\, Dec 2\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\n
  Raid bosses: Dialga\n\nhttps://leekduck.com/events/shadow-dialga-in-shadow
@@ -323,7 +323,7 @@ DTEND;VALUE=DATE:20270106
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Raids: Falinks
 DESCRIPTION:Wed\, Dec 30\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\
  nRaid bosses: Mega Falinks\nCan be shiny: Mega Falinks\n\nhttps://leekduck
@@ -336,7 +336,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:5★ Raids: Tornadus\, Thundurus\, and Landorus (Therian)
 DESCRIPTION:Wed\, Dec 30\, 6:00 AM – Tue\, Jan 5\, 10:00 PM local time\n\
  nRaid bosses: \n\nhttps://leekduck.com/events/tornadus-thundurus-landorus-
@@ -350,7 +350,7 @@ DTEND;VALUE=DATE:20270106
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Raids: Latios
 DESCRIPTION:Wed\, Jan 6\, 6:00 AM – Tue\, Jan 12\, 10:00 PM local time\n\
  nRaid bosses: Mega Latios\nCan be shiny: Mega Latios\n\nhttps://leekduck.c
@@ -363,7 +363,7 @@ DTEND;VALUE=DATE:20270113
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Raids: Latias
 DESCRIPTION:Wed\, Jan 13\, 6:00 AM – Tue\, Jan 19\, 10:00 PM local time\n
  \nRaid bosses: Mega Latias\nCan be shiny: Mega Latias\n\nhttps://leekduck.
@@ -376,7 +376,7 @@ DTEND;VALUE=DATE:20270120
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Raids: Mawile
 DESCRIPTION:Wed\, Jan 20\, 6:00 AM – Tue\, Jan 26\, 10:00 PM local time\n
  \nRaid bosses: Mega Mawile\nCan be shiny: Mega Mawile\n\nhttps://leekduck.
@@ -388,7 +388,7 @@ DTEND;VALUE=DATE:20270127
 END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:5★ Raids: Raikou\, Entei\, and Suicune
 DESCRIPTION:Wed\, Jan 20\, 6:00 AM – Tue\, Jan 26\, 10:00 PM local time\n
  \nRaid bosses: \n\nhttps://leekduck.com/events/raikou-entei-suicune-in-5-s
@@ -402,7 +402,7 @@ DTEND;VALUE=DATE:20270127
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Shadow Raids: Palkia
 DESCRIPTION:Wed\, Jan 6\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\n
  Raid bosses: Palkia\n\nhttps://leekduck.com/events/shadow-palkia-in-shadow
@@ -414,7 +414,7 @@ DTEND;VALUE=DATE:20270203
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Mega Raids: Steelix
 DESCRIPTION:Wed\, Jan 27\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\
  nRaid bosses: Mega Steelix\nCan be shiny: Mega Steelix\n\nhttps://leekduck
@@ -426,7 +426,7 @@ DTEND;VALUE=DATE:20270203
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:5★ Raids: Reshiram
 DESCRIPTION:Wed\, Jan 27\, 6:00 AM – Tue\, Feb 2\, 10:00 PM local time\n\
  nRaid bosses: \n\nhttps://leekduck.com/events/reshiram-in-5-star-raid-batt
@@ -438,26 +438,8 @@ DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270203
 END:VEVENT
 BEGIN:VEVENT
-UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20270101T060202Z
-SUMMARY:Plusle and Minun Spotlight Hour (2× Catch Candy)
-DESCRIPTION:Thu\, Dec 31\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
- ch Candy\nFeatured: Plusle\, Minun\nCan be shiny: Plusle\, Minun\n\nhttps:
- //leekduck.com/events/pokemonspotlighthour2026-12-31/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
- hour.jpg
-DTSTART:20261231T180000
-DTEND:20261231T190000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Plusle and Minun Spotlight Hour (2× Catch Candy)
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Machop Spotlight Hour (2× Transfer Candy)
 DESCRIPTION:Thu\, Jan 7\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Tran
  sfer Candy\nFeatured: Machop\nCan be shiny: Machop\n\nhttps://leekduck.com
@@ -475,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Shroomish Spotlight Hour (2× Catch Stardust)
 DESCRIPTION:Thu\, Jan 14\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
  ch Stardust\nFeatured: Shroomish\nCan be shiny: Shroomish\n\nhttps://leekd
@@ -493,7 +475,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour (2× Evolution XP)
 DESCRIPTION:Thu\, Jan 21\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Evo
  lution XP\nFeatured: Goldeen\, Remoraid\, Finneon\nCan be shiny: Goldeen\,
@@ -513,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Stunky Spotlight Hour (2× Catch XP)
 DESCRIPTION:Thu\, Jan 28\, 6:00 PM – 7:00 PM local time\n\nBonus: 2× Cat
  ch XP\nFeatured: Stunky\nCan be shiny: Stunky\n\nhttps://leekduck.com/even
@@ -531,7 +513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Gigantamax Inteleon Max Battle Day (GMT+8 to GMT+14 only)
 DESCRIPTION:Gigantamax Inteleon returns on January 17 from 2:00 p.m. to 5:0
  0 p.m. local time in time zones from GMT+8 through GMT+14.\n\nSun\, Jan 17
@@ -551,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-toxtricity-max-battle-day-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Gigantamax Toxtricity Max Battle Day
 DESCRIPTION:Gigantamax Toxtricity takes center stage in six-star Max Battle
  s!\n\nSat\, Jan 23\, 2:00 PM – 5:00 PM local time\n\nhttps://leekduck.co
@@ -570,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Dynamax Roggenrola Max Monday
 DESCRIPTION:Dynamax Roggenrola may appear in Max Battles from January 4 thr
  ough January 10\, 2027.\n\nMon\, Jan 4\, 6:00 AM – 9:00 PM local time\n\
@@ -588,7 +570,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Dynamax Slowpoke Max Monday
 DESCRIPTION:Dynamax Slowpoke may appear in Max Battles from January 11 thro
  ugh January 17\, 2027.\n\nMon\, Jan 11\, 6:00 AM – 9:00 PM local time\n\
@@ -606,7 +588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Dynamax Mareanie Max Monday
 DESCRIPTION:Dynamax Mareanie may appear in Max Battles from January 18 thro
  ugh January 24\, 2027.\n\nMon\, Jan 18\, 6:00 AM – 9:00 PM local time\n\
@@ -624,7 +606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Dynamax Trapinch Max Monday
 DESCRIPTION:Dynamax Trapinch may appear in Max Battles from January 25 thro
  ugh January 31\, 2027.\n\nMon\, Jan 25\, 6:00 AM – 9:00 PM local time\n\
@@ -642,7 +624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20270101T060202Z
+DTSTAMP:20270102T053209Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 DESCRIPTION:Celebrate Alola worldwide on February 27–28\, 2027\, with Typ
  e: Null\, rotating habitats\, costumed Pikachu\, and optional ticketed res
